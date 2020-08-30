@@ -25,3 +25,8 @@ I also find, that it may be a good idea to download the documentation package at
 Note: this section is specific for CentOS 8 and Salome-Platform 9.5.0
 
 TODO: build Salome-Platform on minimal install and check, which exactly dependencies were missing.
+
+One of the missing parts in Salome documentation - it does not tell, which exactly packages are needed to build it on specific OS. For now I don't have the exact minimal list, but I will tell, which packages I installed, which was enough to successfully build and run Salome-Platform.
+
+I started with "Cent OS 8 Server with GUI".
+
