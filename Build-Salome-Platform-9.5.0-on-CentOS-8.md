@@ -13,8 +13,13 @@ In fact the write thing to download is "Linux CentOS 7 64-bits" (probably others
 
 The reason, why one needs to download binary package even though she/he wants to build it from sources is, that the binary package contains not only binaries of the application, but also, sources of the application, all the libraries and (important!!!) all the dependencies and (also important!!!) the build infrastructure, which allows you to build the platform with relatively few effort.
 
+Note, that even though we download binary version for CentOS (7 in our case), it will not be runnable on CentOS 8, because it requires some lower versions of .so files. This is not bad, as we want to build it from source anyway. Once we do it, we will be able to run the platform.
+
+It is good idea to read the README file inside the "SALOME-9.5.0-CO7-SRC" after you extract it. It provides basic information about the build. I will also discuss the process below.
+
 
 ## Prerequisites of Salome-Platform 9.5.0 on CentOS 8 ##
 
 Note: this section is specific for CentOS 8 and Salome-Platform 9.5.0
 
+TODO: build Salome-Platform on minimal install and check, which exactly dependencies were missing.
