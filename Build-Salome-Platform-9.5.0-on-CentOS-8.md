@@ -48,7 +48,20 @@ $ sudo dnf install python3
 
 Note: CentOS 8 does not have executable `python`, thus one needs to run `sat` as `python3 sat`.
 
+```
+python3 ./sat -t prepare SALOME-9.5.0
+```
 
+Result:
+
+```
+ - openssl-devel : KO (package is not installed!)
+ - tbb-devel : KO (package is not installed!)
+
+...
+
+ /bin/sh: patch: command not found
+```
 
 
 
