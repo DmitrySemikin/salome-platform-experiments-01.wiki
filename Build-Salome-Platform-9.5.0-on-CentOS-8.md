@@ -40,6 +40,13 @@ I started with "Cent OS 8 Server with GUI".
 
 3. To extract file: sudo dnf install tar
 
-3. 
+3. To run "sat":
+
+    $ sudo dnf install python3
+
+Note: CentOS 8 does not have executable `python`, thus one needs to run `sat` as `python3 sat`.
+
+
+
 
 
