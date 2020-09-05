@@ -34,9 +34,11 @@ I started with "Cent OS 8 Server with GUI".
 
 # Build Process #
 
-1. Install CentOS 8 Minimal
+1. Install CentOS 8 Minimal, update: sudo dnf upgrade
 
-2. Get Package "SALOME-9.5.0-CO7-SRC.tar.gz", extract it.
+2. Get Package "SALOME-9.5.0-CO7-SRC.tar.gz"
+
+3. To extract file: sudo dnf install tar
 
 3. 
 
