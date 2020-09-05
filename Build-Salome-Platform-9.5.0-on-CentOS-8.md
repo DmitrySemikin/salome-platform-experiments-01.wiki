@@ -36,6 +36,8 @@ I started with "Cent OS 8 Server with GUI".
 
 1. Install CentOS 8 Minimal
 
-2. Get Package ""
+2. Get Package "SALOME-9.5.0-CO7-SRC.tar.gz", extract it.
+
+3. 
 
 
