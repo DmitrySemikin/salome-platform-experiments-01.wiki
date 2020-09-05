@@ -30,3 +30,12 @@ One of the missing parts in Salome documentation - it does not tell, which exact
 
 I started with "Cent OS 8 Server with GUI".
 
+...
+
+# Build Process #
+
+1. Install CentOS 8 Minimal
+
+2. Get Package ""
+
+
